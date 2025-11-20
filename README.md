@@ -1,4 +1,4 @@
-# Crop Disease Classification - Syngenta Take-Home
+# Crop Disease Classification 
 
 This contains an end-to-end machine learning workflow to detect crop diseases from leaf images, optimized for deployment in farmer-facing mobile applications.
 
